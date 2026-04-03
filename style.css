@@ -1,0 +1,74 @@
+/* --- RESET & GLOBAL --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; background-color: #fff; color: #111; overflow-x: hidden; }
+
+/* --- HERO LOGO --- */
+.full-width-logo { width: 100%; height: auto; display: block; }
+
+/* --- NAVIGATION & DROPDOWNS --- */
+.main-nav { position: sticky; top: 0; background: #fff; z-index: 9999; border-bottom: 1px solid #eee; padding: 15px 0; }
+.nav-links { display: flex; justify-content: center; list-style: none; gap: 40px; }
+.nav-links li { position: relative; }
+.nav-links a { text-decoration: none; color: #000; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; }
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    min-width: 200px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: none;
+    padding: 15px 0;
+    list-style: none;
+    z-index: 10000;
+}
+
+.dropdown:hover .dropdown-menu { display: block; }
+
+.dropdown-menu li a {
+    padding: 12px 25px !important;
+    display: block !important;
+    font-size: 10px !important;
+    color: #777 !important;
+    transition: 0.3s;
+}
+
+.dropdown-menu li a:hover { background: #f9f9f9; color: #000 !important; }
+
+/* --- CATEGORY BLOCKS --- */
+.category-block { padding: 80px 0; border-bottom: 1px solid #f2f2f2; scroll-margin-top: 80px; }
+.gray-bg { background-color: #fafafa; }
+.section-title { text-align: center; margin-bottom: 40px; letter-spacing: 5px; text-transform: uppercase; font-size: 20px; font-weight: 300; }
+
+/* --- CAROUSEL --- */
+.carousel-container { display: flex; align-items: center; max-width: 1400px; margin: 0 auto; padding: 0 20px; }
+.product-grid { display: flex; gap: 20px; overflow-x: hidden; scroll-behavior: smooth; width: 100%; }
+.product-card { flex: 0 0 calc(25% - 15px); min-width: 280px; text-align: center; }
+.image-box { position: relative; background: #fdfdfd; margin-bottom: 15px; }
+.image-box img { width: 100%; height: 400px; object-fit: contain; }
+.brand-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px; }
+.new-price { font-weight: bold; font-size: 14px; }
+.nav-arrow { background: none; border: none; font-size: 24px; cursor: pointer; color: #ccc; padding: 20px; }
+
+/* --- SELL BANNER --- */
+.luxury-sell-banner { background: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600') center/cover; height: 500px; }
+.banner-overlay { background: rgba(0,0,0,0.5); height: 100%; display: flex; align-items: center; justify-content: center; }
+.banner-content { text-align: center; color: #fff; max-width: 600px; }
+.gold-btn { background: transparent; border: 1px solid #fff; color: #fff; padding: 15px 40px; cursor: pointer; text-transform: uppercase; margin-top: 20px; }
+.gold-btn:hover { background: #fff; color: #000; }
+
+/* --- ABOUT & FOOTER --- */
+.about-container { padding: 100px 20px; background: #fff; text-align: center; }
+.about-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; max-width: 1000px; margin: 50px auto 0; }
+.site-footer { padding: 60px 0; border-top: 1px solid #eee; text-align: center; }
+.whatsapp-float { position: fixed; bottom: 30px; right: 30px; z-index: 10000; }
+
+/* --- MOBILE --- */
+@media (max-width: 768px) {
+    .product-card { flex: 0 0 85%; }
+    .about-grid { grid-template-columns: 1fr; }
+    .nav-links { gap: 15px; }
+    .nav-links a { font-size: 9px; }
+}

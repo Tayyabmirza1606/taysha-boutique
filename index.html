@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAYSHA | Curated Luxury Marketplace</title>
+    <link rel="icon" type="image/png" href="Images/favicon.png"> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <img src="Images/aysha logo.png" alt="TAYSHA Logo" class="full-width-logo">
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Men</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#men-new">New Apparel</a></li>
+                    <li><a href="#men-used">Pre-Loved Apparel</a></li>
+                    <li><a href="#men-watches">Luxury Watches</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Women</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#women-new">New Apparel</a></li>
+                    <li><a href="#women-used">Pre-Loved Apparel</a></li>
+                    <li><a href="#women-jewelry">Fine Jewelry</a></li>
+                    <li><a href="#women-makeup">Makeup & Beauty</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Kids</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#kids-new">New Apparel</a></li>
+                    <li><a href="#kids-used">Pre-Loved Apparel</a></li>
+                    <li><a href="#kids-toys">Toys & Games</a></li>
+                </ul>
+            </li>
+            <li><a href="#about-section">About</a></li>
+        </ul>
+    </nav>
+
+    <section id="men-new" class="category-block">
+        <h2 class="section-title">Men: New Apparel</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow" onclick="moveSlide('menNewGrid', -1)">&#10094;</button>
+            <div class="product-grid" id="menNewGrid">
+                <div class="product-card">
+                    <div class="image-box"><img src="Images/blue shirt.jpg"></div>
+                    <div class="product-details"><p class="brand-title">American Eagle Polo | New</p><span class="new-price">Rs.1,300</span></div>
+                </div>
+            </div>
+            <button class="nav-arrow" onclick="moveSlide('menNewGrid', 1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="men-used" class="category-block">
+        <h2 class="section-title">Men: Pre-Loved Apparel</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow" onclick="moveSlide('menUsedGrid', -1)">&#10094;</button>
+            <div class="product-grid" id="menUsedGrid">
+                <div class="product-card">
+                    <div class="image-box"><img src="Images/pink shirt.jpg"></div>
+                    <div class="product-details"><p class="brand-title">Polo Ralph Lauren | Used</p><span class="new-price">Rs.1,200</span></div>
+                </div>
+            </div>
+            <button class="nav-arrow" onclick="moveSlide('menUsedGrid', 1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="men-watches" class="category-block">
+        <h2 class="section-title">Men: Luxury Watches</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow" onclick="moveSlide('menWatchGrid', -1)">&#10094;</button>
+            <div class="product-grid" id="menWatchGrid">
+                <div class="product-card">
+                    <div class="image-box"><img src="https://via.placeholder.com/400x500?text=Luxury+Watch"></div>
+                    <div class="product-details"><p class="brand-title">Seiko 5 Automatic</p><span class="new-price">Rs.22,000</span></div>
+                </div>
+            </div>
+            <button class="nav-arrow" onclick="moveSlide('menWatchGrid', 1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="women-new" class="category-block gray-bg">
+        <h2 class="section-title">Women: New Apparel</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow" onclick="moveSlide('womenNewGrid', -1)">&#10094;</button>
+            <div class="product-grid" id="womenNewGrid">
+                <div class="product-card">
+                    <div class="image-box"><img src="https://via.placeholder.com/400x500?text=New+Dress"></div>
+                    <div class="product-details"><p class="brand-title">ZARA Evening Dress | New</p><span class="new-price">Rs.8,500</span></div>
+                </div>
+            </div>
+            <button class="nav-arrow" onclick="moveSlide('womenNewGrid', 1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section class="luxury-sell-banner">
+        <div class="banner-overlay">
+            <div class="banner-content">
+                <span class="subtitle">CONSIGNMENT SERVICES</span>
+                <h2>Turn Your Closet Into Capital</h2>
+                <p>Submit your luxury items for professional curation and sale.</p>
+                <button class="gold-btn" onclick="openWhatsApp()">Speak with a Curator</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-section" class="about-container">
+        <div class="about-content">
+            <h2>The TAYSHA Standard</h2>
+            <div class="about-grid">
+                <div class="about-item"><h3>Curated</h3><p>Hand-picked for timeless style.</p></div>
+                <div class="about-item"><h3>Authentic</h3><p>100% money-back guarantee.</p></div>
+                <div class="about-item"><h3>Premium</h3><p>Pakistan's luxury reseller.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>© 2026 TAYSHA CURATED | RAWALPINDI, PAKISTAN</p>
+        <div class="footer-links">
+            <a href="https://instagram.com/taysha_pk" target="_blank">Instagram</a>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923065185144" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="55">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
