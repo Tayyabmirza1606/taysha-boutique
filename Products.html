@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | TAYSHA</title>
+    <meta name="description" content="Shop curated new and pre-loved apparel, watches, and jewelry at TAYSHA.">
+    <link rel="icon" type="image/png" href="Images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section hero-compact">
+        <img src="Images/aysha logo.png" alt="TAYSHA Logo" class="full-width-logo">
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Men</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#men-new">New Apparel</a></li>
+                    <li><a href="#men-used">Pre-Loved Apparel</a></li>
+                    <li><a href="#men-watches">Luxury Watches</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Women</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#women-new">New Apparel</a></li>
+                    <li><a href="#women-used">Pre-Loved Apparel</a></li>
+                    <li><a href="#women-jewelry">Fine Jewelry</a></li>
+                    <li><a href="#women-makeup">Makeup &amp; Beauty</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Kids</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#kids-new">New Apparel</a></li>
+                    <li><a href="#kids-used">Pre-Loved Apparel</a></li>
+                    <li><a href="#kids-toys">Toys &amp; Games</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="cart.html" class="cart-link">
+                    Cart
+                    <span id="cart-badge" class="cart-badge">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <section id="men-new" class="category-block">
+        <h2 class="section-title">Men: New Apparel</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow" onclick="moveSlide('menNewGrid', -1)" aria-label="Scroll left">&#10094;</button>
+            <div class="product-grid" id="menNewGrid"></div>
+            <button class="nav-arrow" onclick="moveSlide('menNewGrid', 1)" aria-label="Scroll right">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="men-used" class="category-block">
+        <h2 class="section-title">Men: Pre-Loved Apparel</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow" onclick="moveSlide('menUsedGrid', -1)" aria-label="Scroll left">&#10094;</button>
+            <div class="product-grid" id="menUsedGrid"></div>
+            <button class="nav-arrow" onclick="moveSlide('menUsedGrid', 1)" aria-label="Scroll right">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="men-watches" class="category-block">
+        <h2 class="section-title">Men: Luxury Watches</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow" onclick="moveSlide('menWatchGrid', -1)" aria-label="Scroll left">&#10094;</button>
+            <div class="product-grid" id="menWatchGrid"></div>
+            <button class="nav-arrow" onclick="moveSlide('menWatchGrid', 1)" aria-label="Scroll right">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="women-new" class="category-block gray-bg">
+        <h2 class="section-title">Women: New Apparel</h2>
+        <div class="carousel-container">
+            <button class="nav-arrow" onclick="moveSlide('womenNewGrid', -1)" aria-label="Scroll left">&#10094;</button>
+            <div class="product-grid" id="womenNewGrid"></div>
+            <button class="nav-arrow" onclick="moveSlide('womenNewGrid', 1)" aria-label="Scroll right">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Coming soon stubs — keeps nav links from breaking until real inventory is added -->
+    <section id="women-used" class="category-block coming-soon">
+        <h2 class="section-title">Women: Pre-Loved Apparel</h2>
+        <p class="coming-soon-text">New arrivals coming soon. <a href="https://wa.me/923065185144" target="_blank" rel="noopener noreferrer">Message us</a> if you're looking for something specific.</p>
+    </section>
+
+    <section id="women-jewelry" class="category-block gray-bg coming-soon">
+        <h2 class="section-title">Women: Fine Jewelry</h2>
+        <p class="coming-soon-text">New arrivals coming soon. <a href="https://wa.me/923065185144" target="_blank" rel="noopener noreferrer">Message us</a> if you're looking for something specific.</p>
+    </section>
+
+    <section id="women-makeup" class="category-block coming-soon">
+        <h2 class="section-title">Women: Makeup &amp; Beauty</h2>
+        <p class="coming-soon-text">New arrivals coming soon. <a href="https://wa.me/923065185144" target="_blank" rel="noopener noreferrer">Message us</a> if you're looking for something specific.</p>
+    </section>
+
+    <section id="kids-new" class="category-block gray-bg coming-soon">
+        <h2 class="section-title">Kids: New Apparel</h2>
+        <p class="coming-soon-text">New arrivals coming soon. <a href="https://wa.me/923065185144" target="_blank" rel="noopener noreferrer">Message us</a> if you're looking for something specific.</p>
+    </section>
+
+    <section id="kids-used" class="category-block coming-soon">
+        <h2 class="section-title">Kids: Pre-Loved Apparel</h2>
+        <p class="coming-soon-text">New arrivals coming soon. <a href="https://wa.me/923065185144" target="_blank" rel="noopener noreferrer">Message us</a> if you're looking for something specific.</p>
+    </section>
+
+    <section id="kids-toys" class="category-block gray-bg coming-soon">
+        <h2 class="section-title">Kids: Toys &amp; Games</h2>
+        <p class="coming-soon-text">New arrivals coming soon. <a href="https://wa.me/923065185144" target="_blank" rel="noopener noreferrer">Message us</a> if you're looking for something specific.</p>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> TAYSHA CURATED | RAWALPINDI, PAKISTAN</p>
+        <div class="footer-links">
+            <a href="https://instagram.com/taysha_pk" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923065185144" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="55" alt="WhatsApp">
+    </a>
+
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+    <script src="productsPage.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

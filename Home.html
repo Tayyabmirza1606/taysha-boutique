@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAYSHA | Curated Luxury Marketplace</title>
+    <meta name="description" content="TAYSHA — Pakistan's curated luxury marketplace for new and pre-loved apparel, watches, and jewelry.">
+    <link rel="icon" type="image/png" href="Images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <img src="Images/aysha logo.png" alt="TAYSHA Logo" class="full-width-logo">
+    </header>
+
+    <!-- Shared nav across all pages -->
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="home.html#about-section">About</a></li>
+            <li>
+                <a href="cart.html" class="cart-link">
+                    Cart
+                    <span id="cart-badge" class="cart-badge">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="home-hero-copy">
+        <span class="subtitle">CURATED LUXURY MARKETPLACE</span>
+        <h1>Timeless Pieces. Verified Authentic.</h1>
+        <p>Discover new and pre-loved apparel, watches, and jewelry — hand-picked for style that lasts.</p>
+        <a href="products.html" class="gold-btn dark-btn">Shop the Collection</a>
+    </section>
+
+    <section class="category-preview-grid">
+        <a href="products.html#men-new" class="category-tile">
+            <img src="Images/blue shirt.jpg" alt="Men's apparel">
+            <span>Men</span>
+        </a>
+        <a href="products.html#women-new" class="category-tile">
+            <img src="https://via.placeholder.com/500x600?text=Women" alt="Women's apparel">
+            <span>Women</span>
+        </a>
+        <a href="products.html#men-watches" class="category-tile">
+            <img src="https://via.placeholder.com/500x600?text=Watches" alt="Luxury watches">
+            <span>Watches</span>
+        </a>
+    </section>
+
+    <section class="luxury-sell-banner">
+        <div class="banner-overlay">
+            <div class="banner-content">
+                <span class="subtitle">CONSIGNMENT SERVICES</span>
+                <h2>Turn Your Closet Into Capital</h2>
+                <p>Submit your luxury items for professional curation and sale.</p>
+                <button class="gold-btn" onclick="openWhatsApp()">Speak with a Curator</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-section" class="about-container">
+        <div class="about-content">
+            <h2>The TAYSHA Standard</h2>
+            <div class="about-grid">
+                <div class="about-item"><h3>Curated</h3><p>Hand-picked for timeless style.</p></div>
+                <div class="about-item"><h3>Authentic</h3><p>100% money-back guarantee.</p></div>
+                <div class="about-item"><h3>Premium</h3><p>Pakistan's luxury reseller.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> TAYSHA CURATED | RAWALPINDI, PAKISTAN</p>
+        <div class="footer-links">
+            <a href="https://instagram.com/taysha_pk" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/923065185144" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="55" alt="WhatsApp">
+    </a>
+
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

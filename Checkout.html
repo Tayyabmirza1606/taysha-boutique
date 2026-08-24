@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | TAYSHA</title>
+    <link rel="icon" type="image/png" href="Images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section hero-compact">
+        <img src="Images/aysha logo.png" alt="TAYSHA Logo" class="full-width-logo">
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="home.html#about-section">About</a></li>
+            <li>
+                <a href="cart.html" class="cart-link">
+                    Cart
+                    <span id="cart-badge" class="cart-badge">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h1>Checkout</h1>
+    </section>
+
+    <section id="checkout-page" class="checkout-page">
+
+        <div id="checkout-form-section" class="checkout-grid">
+            <div class="checkout-form-col">
+                <h2>Shipping Details</h2>
+                <form id="checkout-form">
+                    <input type="text" id="checkout-name" placeholder="Full Name" required>
+                    <input type="tel" id="checkout-phone" placeholder="Phone Number" required>
+                    <input type="text" id="checkout-address" placeholder="Street Address" required>
+                    <input type="text" id="checkout-city" placeholder="City" required>
+                    <button type="submit" class="gold-btn dark-btn">Place Order via WhatsApp</button>
+                    <p class="checkout-note">Your order details will be sent directly to our WhatsApp for confirmation — no payment gateway yet, so we'll coordinate payment and delivery with you personally.</p>
+                </form>
+            </div>
+
+            <div class="checkout-summary-col">
+                <h2>Order Summary</h2>
+                <div id="order-summary-items" class="order-summary-items"></div>
+                <div class="order-summary-total-row">
+                    <span>Total</span>
+                    <span id="order-summary-total">Rs.0</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="checkout-confirmation" class="checkout-confirmation" style="display:none;">
+            <h2>Thank you!</h2>
+            <p>Your order has been sent to us on WhatsApp. We'll confirm availability, payment, and delivery details with you shortly.</p>
+            <a href="products.html" class="gold-btn dark-btn">Continue Shopping</a>
+        </div>
+
+    </section>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> TAYSHA CURATED | RAWALPINDI, PAKISTAN</p>
+        <div class="footer-links">
+            <a href="https://instagram.com/taysha_pk" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script src="script.js"></script>
+    <script src="checkoutPage.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

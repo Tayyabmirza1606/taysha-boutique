@@ -1,0 +1,76 @@
+/**
+ * Renders the cart page from localStorage cart data + the shared PRODUCTS catalog.
+ */
+
+function renderCartPage() {
+    const cart = getCart();
+    const container = document.getElementById("cart-items");
+    const emptyMsg = document.getElementById("cart-empty");
+    const summary = document.getElementById("cart-summary");
+
+    const entries = Object.entries(cart);
+
+    if (entries.length === 0) {
+        container.innerHTML = "";
+        emptyMsg.style.display = "block";
+        summary.style.display = "none";
+        return;
+    }
+
+    emptyMsg.style.display = "none";
+    summary.style.display = "block";
+
+    container.innerHTML = entries.map(([id, qty]) => {
+        const product = getProductById(id);
+        if (!product) return "";
+        const lineTotal = product.price * qty;
+        return `
+            <div class="cart-row" data-product-id="${id}">
+                <img src="${product.image}" alt="${product.title}" class="cart-row-img">
+                <div class="cart-row-details">
+                    <p class="brand-title">${product.title}</p>
+                    <span class="new-price">${formatPKR(product.price)}</span>
+                </div>
+                <div class="cart-row-qty">
+                    <button class="qty-btn" data-action="decrease" aria-label="Decrease quantity">-</button>
+                    <span class="qty-value">${qty}</span>
+                    <button class="qty-btn" data-action="increase" aria-label="Increase quantity">+</button>
+                </div>
+                <div class="cart-row-total">${formatPKR(lineTotal)}</div>
+                <button class="remove-btn" data-action="remove" aria-label="Remove item">&times;</button>
+            </div>
+        `;
+    }).join("");
+
+    document.getElementById("cart-total").textContent = formatPKR(getCartTotal());
+}
+
+function handleCartRowClick(e) {
+    const row = e.target.closest(".cart-row");
+    if (!row) return;
+
+    const productId = row.getAttribute("data-product-id");
+    const action = e.target.getAttribute("data-action");
+    if (!action) return;
+
+    const cart = getCart();
+    const currentQty = cart[productId] || 0;
+
+    if (action === "increase") {
+        updateCartQuantity(productId, currentQty + 1);
+    } else if (action === "decrease") {
+        updateCartQuantity(productId, currentQty - 1);
+    } else if (action === "remove") {
+        removeFromCart(productId);
+    }
+
+    renderCartPage();
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    renderCartPage();
+    const container = document.getElementById("cart-items");
+    if (container) {
+        container.addEventListener("click", handleCartRowClick);
+    }
+});
