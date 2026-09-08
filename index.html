@@ -16,7 +16,7 @@
     <nav class="main-nav">
         <ul class="nav-links">
             <li class="dropdown">
-                <a href="javascript:void(0)" class="dropbtn">Men</a>
+                <a href="Men.html" class="dropbtn">Men</a>
                 <ul class="dropdown-menu">
                     <li><a href="#men-new">New Apparel</a></li>
                     <li><a href="#men-used">Pre-Loved Apparel</a></li>
@@ -24,7 +24,7 @@
                 </ul>
             </li>
             <li class="dropdown">
-                <a href="javascript:void(0)" class="dropbtn">Women</a>
+                <a href="Women.html" class="dropbtn">Women</a>
                 <ul class="dropdown-menu">
                     <li><a href="#women-new">New Apparel</a></li>
                     <li><a href="#women-used">Pre-Loved Apparel</a></li>
@@ -33,7 +33,7 @@
                 </ul>
             </li>
             <li class="dropdown">
-                <a href="javascript:void(0)" class="dropbtn">Kids</a>
+                <a href="Kids.html" class="dropbtn">Kids</a>
                 <ul class="dropdown-menu">
                     <li><a href="#kids-new">New Apparel</a></li>
                     <li><a href="#kids-used">Pre-Loved Apparel</a></li>
@@ -41,6 +41,7 @@
                 </ul>
             </li>
             <li><a href="#about-section">About</a></li>
+            <li><a href="Cart.html" class="cart-link">Cart <span id="cart-badge" class="cart-badge">0</span></a></li>
         </ul>
     </nav>
 
@@ -49,9 +50,9 @@
         <div class="carousel-container">
             <button class="nav-arrow" onclick="moveSlide('menNewGrid', -1)">&#10094;</button>
             <div class="product-grid" id="menNewGrid">
-                <div class="product-card">
+                <div class="product-card" data-product-id="p1">
                     <div class="image-box"><img src="Images/blue shirt.jpg"></div>
-                    <div class="product-details"><p class="brand-title">American Eagle Polo | New</p><span class="new-price">Rs.1,300</span></div>
+                    <div class="product-details"><p class="brand-title">American Eagle Polo | New</p><span class="new-price">Rs.1,300</span><button class="add-to-cart-btn landing-add" type="button">Add to Cart</button></div>
                 </div>
             </div>
             <button class="nav-arrow" onclick="moveSlide('menNewGrid', 1)">&#10095;</button>
@@ -63,9 +64,9 @@
         <div class="carousel-container">
             <button class="nav-arrow" onclick="moveSlide('menUsedGrid', -1)">&#10094;</button>
             <div class="product-grid" id="menUsedGrid">
-                <div class="product-card">
+                <div class="product-card" data-product-id="p5">
                     <div class="image-box"><img src="Images/pink shirt.jpg"></div>
-                    <div class="product-details"><p class="brand-title">Polo Ralph Lauren | Used</p><span class="new-price">Rs.1,200</span></div>
+                    <div class="product-details"><p class="brand-title">Polo Ralph Lauren | Used</p><span class="new-price">Rs.1,200</span><button class="add-to-cart-btn landing-add" type="button">Add to Cart</button></div>
                 </div>
             </div>
             <button class="nav-arrow" onclick="moveSlide('menUsedGrid', 1)">&#10095;</button>
@@ -77,9 +78,9 @@
         <div class="carousel-container">
             <button class="nav-arrow" onclick="moveSlide('menWatchGrid', -1)">&#10094;</button>
             <div class="product-grid" id="menWatchGrid">
-                <div class="product-card">
-                    <div class="image-box"><img src="https://via.placeholder.com/400x500?text=Luxury+Watch"></div>
-                    <div class="product-details"><p class="brand-title">Seiko 5 Automatic</p><span class="new-price">Rs.22,000</span></div>
+                <div class="product-card" data-product-id="p9">
+                    <div class="image-box"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85" alt="Luxury watch"></div>
+                    <div class="product-details"><p class="brand-title">Seiko 5 Automatic</p><span class="new-price">Rs.22,000</span><button class="add-to-cart-btn landing-add" type="button">Add to Cart</button></div>
                 </div>
             </div>
             <button class="nav-arrow" onclick="moveSlide('menWatchGrid', 1)">&#10095;</button>
@@ -91,9 +92,9 @@
         <div class="carousel-container">
             <button class="nav-arrow" onclick="moveSlide('womenNewGrid', -1)">&#10094;</button>
             <div class="product-grid" id="womenNewGrid">
-                <div class="product-card">
-                    <div class="image-box"><img src="https://via.placeholder.com/400x500?text=New+Dress"></div>
-                    <div class="product-details"><p class="brand-title">ZARA Evening Dress | New</p><span class="new-price">Rs.8,500</span></div>
+                <div class="product-card" data-product-id="p13">
+                    <div class="image-box"><img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=700&q=85" alt="Evening dress"></div>
+                    <div class="product-details"><p class="brand-title">ZARA Evening Dress | New</p><span class="new-price">Rs.8,500</span><button class="add-to-cart-btn landing-add" type="button">Add to Cart</button></div>
                 </div>
             </div>
             <button class="nav-arrow" onclick="moveSlide('womenNewGrid', 1)">&#10095;</button>
@@ -101,6 +102,7 @@
     </section>
 
     <section class="luxury-sell-banner">
+        <img class="sell-banner-image" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=85" alt="Curated clothing store">
         <div class="banner-overlay">
             <div class="banner-content">
                 <span class="subtitle">CONSIGNMENT SERVICES</span>
@@ -133,6 +135,8 @@
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="55">
     </a>
 
+    <script src="Products.js"></script>
+    <script src="Cart.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

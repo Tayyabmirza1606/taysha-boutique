@@ -28,7 +28,7 @@ function initAddToCartButtons() {
     document.querySelectorAll(".add-to-cart-btn").forEach(btn => {
         btn.addEventListener("click", () => {
             const productId = btn.getAttribute("data-product-id");
-            addToCart(productId, 1);
+            addToCart(productId, 1, btn);
 
             const originalText = btn.textContent;
             btn.textContent = "Added ✓";

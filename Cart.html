@@ -15,11 +15,11 @@
 
     <nav class="main-nav">
         <ul class="nav-links">
-            <li><a href="home.html">Home</a></li>
-            <li><a href="products.html">Shop</a></li>
-            <li><a href="home.html#about-section">About</a></li>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Products.html">Shop</a></li>
+            <li><a href="Home.html#about-section">About</a></li>
             <li>
-                <a href="cart.html" class="cart-link active">
+                <a href="Cart.html" class="cart-link active">
                     Cart
                     <span id="cart-badge" class="cart-badge">0</span>
                 </a>
@@ -33,7 +33,7 @@
 
     <section class="cart-page">
         <p id="cart-empty" class="cart-empty-msg" style="display:none;">
-            Your cart is empty. <a href="products.html">Continue shopping →</a>
+            Your cart is empty. <a href="Products.html">Continue shopping →</a>
         </p>
 
         <div id="cart-items" class="cart-items"></div>
@@ -44,10 +44,24 @@
                 <span id="cart-total">Rs.0</span>
             </div>
             <p class="cart-summary-note">Shipping and any applicable taxes calculated at checkout.</p>
-            <a href="checkout.html" class="gold-btn dark-btn cart-checkout-btn">Proceed to Checkout</a>
-            <a href="products.html" class="continue-shopping-link">Continue Shopping</a>
+            <a href="Checkout.html" class="gold-btn dark-btn cart-checkout-btn">Proceed to Checkout</a>
+            <a href="Products.html" class="continue-shopping-link">Continue Shopping</a>
         </div>
     </section>
+
+    <div id="remove-modal" class="remove-modal" aria-hidden="true">
+        <div class="remove-modal-backdrop" data-modal-close></div>
+        <div class="remove-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="remove-modal-title">
+            <button class="remove-modal-close" type="button" data-modal-close aria-label="Close dialog">&times;</button>
+            <span class="remove-modal-eyebrow">CART UPDATE</span>
+            <h2 id="remove-modal-title">Remove this item?</h2>
+            <p id="remove-modal-message">This item will be removed from your cart.</p>
+            <div class="remove-modal-actions">
+                <button id="remove-modal-cancel" class="modal-cancel-btn" type="button">Cancel</button>
+                <button id="remove-modal-confirm" class="modal-confirm-btn" type="button">Remove item</button>
+            </div>
+        </div>
+    </div>
 
     <footer class="site-footer">
         <p>&copy; <span id="year"></span> TAYSHA CURATED | RAWALPINDI, PAKISTAN</p>
@@ -56,10 +70,10 @@
         </div>
     </footer>
 
-    <script src="products.js"></script>
-    <script src="cart.js"></script>
+    <script src="Products.js"></script>
+    <script src="Cart.js"></script>
     <script src="script.js"></script>
-    <script src="cartPage.js"></script>
+    <script src="Cartpage.js"></script>
     <script>
         document.getElementById("year").textContent = new Date().getFullYear();
     </script>

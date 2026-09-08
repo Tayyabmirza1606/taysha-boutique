@@ -14,7 +14,7 @@ function renderOrderSummary() {
 
     if (entries.length === 0) {
         document.getElementById("checkout-page").innerHTML =
-            '<p class="cart-empty-msg">Your cart is empty. <a href="products.html">Continue shopping →</a></p>';
+            '<p class="cart-empty-msg">Your cart is empty. <a href="Products.html">Continue shopping →</a></p>';
         return;
     }
 

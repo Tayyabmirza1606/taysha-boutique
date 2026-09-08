@@ -24,11 +24,39 @@ function saveCart(cart) {
     }
 }
 
-function addToCart(productId, qty = 1) {
+function addToCart(productId, qty = 1, sourceElement = null) {
     const cart = getCart();
     cart[productId] = (cart[productId] || 0) + qty;
     saveCart(cart);
     updateCartBadge();
+    animateCartAddition(productId, sourceElement);
+}
+
+function animateCartAddition(productId, sourceElement) {
+    const badge = document.getElementById("cart-badge");
+    const card = sourceElement?.closest(".product-card") || document.querySelector(`.product-card[data-product-id="${productId}"]`);
+    const image = card?.querySelector(".image-box img");
+    if (!badge || !image || !document.body.animate) return;
+
+    const start = image.getBoundingClientRect();
+    const end = badge.getBoundingClientRect();
+    const flyer = image.cloneNode();
+    flyer.className = "cart-flyer";
+    flyer.style.left = `${start.left + start.width / 2 - 32}px`;
+    flyer.style.top = `${start.top + start.height / 2 - 32}px`;
+    document.body.appendChild(flyer);
+
+    const animation = flyer.animate([
+        { transform: "translate(0, 0) scale(1)", opacity: 1 },
+        { transform: `translate(${end.left + end.width / 2 - start.left - start.width / 2}px, ${end.top + end.height / 2 - start.top - start.height / 2}px) scale(.18)`, opacity: .35 }
+    ], { duration: 750, easing: "cubic-bezier(.2,.8,.3,1)" });
+
+    animation.onfinish = () => {
+        flyer.remove();
+        badge.classList.remove("cart-bump");
+        void badge.offsetWidth;
+        badge.classList.add("cart-bump");
+    };
 }
 
 function updateCartQuantity(productId, qty) {

@@ -16,9 +16,9 @@
 
     <nav class="main-nav">
         <ul class="nav-links">
-            <li><a href="home.html">Home</a></li>
+            <li><a href="Home.html">Home</a></li>
             <li class="dropdown">
-                <a href="javascript:void(0)" class="dropbtn">Men</a>
+                <a href="Men.html" class="dropbtn">Men</a>
                 <ul class="dropdown-menu">
                     <li><a href="#men-new">New Apparel</a></li>
                     <li><a href="#men-used">Pre-Loved Apparel</a></li>
@@ -26,7 +26,7 @@
                 </ul>
             </li>
             <li class="dropdown">
-                <a href="javascript:void(0)" class="dropbtn">Women</a>
+                <a href="Women.html" class="dropbtn">Women</a>
                 <ul class="dropdown-menu">
                     <li><a href="#women-new">New Apparel</a></li>
                     <li><a href="#women-used">Pre-Loved Apparel</a></li>
@@ -35,7 +35,7 @@
                 </ul>
             </li>
             <li class="dropdown">
-                <a href="javascript:void(0)" class="dropbtn">Kids</a>
+                <a href="Kids.html" class="dropbtn">Kids</a>
                 <ul class="dropdown-menu">
                     <li><a href="#kids-new">New Apparel</a></li>
                     <li><a href="#kids-used">Pre-Loved Apparel</a></li>
@@ -43,7 +43,7 @@
                 </ul>
             </li>
             <li>
-                <a href="cart.html" class="cart-link">
+                    <a href="Cart.html" class="cart-link">
                     Cart
                     <span id="cart-badge" class="cart-badge">0</span>
                 </a>
@@ -118,6 +118,29 @@
         <p class="coming-soon-text">New arrivals coming soon. <a href="https://wa.me/923065185144" target="_blank" rel="noopener noreferrer">Message us</a> if you're looking for something specific.</p>
     </section>
 
+    <section class="luxury-sell-banner">
+        <img class="sell-banner-image" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=85" alt="Curated clothing store">
+        <div class="banner-overlay">
+            <div class="banner-content">
+                <span class="subtitle">CONSIGNMENT SERVICES</span>
+                <h2>Turn Your Closet Into Capital</h2>
+                <p>Submit your luxury items for professional curation and sale.</p>
+                <button class="gold-btn" onclick="openWhatsApp()">Speak with a Curator</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-section" class="about-container">
+        <div class="about-content">
+            <h2>The TAYSHA Standard</h2>
+            <div class="about-grid">
+                <div class="about-item"><h3>Curated</h3><p>Hand-picked for timeless style.</p></div>
+                <div class="about-item"><h3>Authentic</h3><p>100% money-back guarantee.</p></div>
+                <div class="about-item"><h3>Premium</h3><p>Pakistan's luxury reseller.</p></div>
+            </div>
+        </div>
+    </section>
+
     <footer class="site-footer">
         <p>&copy; <span id="year"></span> TAYSHA CURATED | RAWALPINDI, PAKISTAN</p>
         <div class="footer-links">
@@ -129,10 +152,10 @@
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="55" alt="WhatsApp">
     </a>
 
-    <script src="products.js"></script>
-    <script src="cart.js"></script>
+    <script src="Products.js"></script>
+    <script src="Cart.js"></script>
     <script src="script.js"></script>
-    <script src="productsPage.js"></script>
+    <script src="Productspage.js"></script>
     <script>
         document.getElementById("year").textContent = new Date().getFullYear();
     </script>
